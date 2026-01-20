@@ -1,0 +1,23 @@
+{
+  "name": "cricket-live-backend",
+  "version": "1.0.0",
+  "description": "Live cricket match sync backend",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js --host",
+    "dev": "nodemon server.js --host"
+  },
+  "dependencies": {
+    "axios": "^1.6.8",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.4.0",
+    "form-data": "^4.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
